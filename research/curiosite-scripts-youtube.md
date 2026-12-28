@@ -11,7 +11,7 @@
 
 ## 0. Résumé
 
-1. **Origine du « Wait… What? »** : je n'ai trouvé **aucune source** qui formule un « principe Wait… What? » nommé, ni chez George Blackman ni ailleurs. L'expression revient plutôt comme une **réaction du spectateur** que plusieurs experts citent au passage, avec deux sens opposés :
+1. **Origine du « Wait… What? »** : le principe vient d'un **reel Instagram des Seo Brothers** (@seo.bros, 10 décembre 2026), fourni par l'utilisateur après la recherche (section 1.0). Il le formule ainsi : « *you say something that makes people go, "Wait, what?" […] Then you answer it, and that answer makes them go, "Wait, what?" again* ». Chaque phrase referme la question précédente et en ouvre une nouvelle. Ni George Blackman ni les autres experts étudiés ne le nomment ainsi. L'expression revient chez eux comme une **réaction du spectateur**, avec deux sens opposés :
    - un **sens positif** : la surprise qui accroche. Kallaway décrit le réflexe d'orientation comme « *the wait, what was that?* ». Paddy Galloway veut que le spectateur blasé finisse par se dire « *oh wait this sounds interesting* ».
    - un **sens négatif** : la confusion qui fait partir. Chez Blackman, « *wait, what was this segment actually about again?* » décrit le spectateur perdu par trop de questions ouvertes à la fois.
 
@@ -31,11 +31,23 @@
    - des **liens de causalité** « mais / donc » plutôt que « et puis » (Trey Parker et Matt Stone).
 4. **Fondement théorique** : la théorie de l'écart d'information de **George Loewenstein (1994)**. La curiosité naît quand l'attention se porte sur un manque de savoir précis. Elle a besoin d'un **minimum de connaissances préalables**. Questions, suites d'événements à l'issue incertaine, attentes contredites et information détenue par d'autres la déclenchent. **Aucun des experts YouTube étudiés ne cite Loewenstein directement** dans les sources que j'ai lues.
 5. **YouTube officiel** : l'aide de YouTube Studio mesure le décrochage des **30 premières secondes** (« Intro »). Elle lie une bonne intro au fait que le contenu **corresponde aux attentes créées par le titre et la miniature**, et elle définit les pics et les creux de rétention. Un billet du blog officiel (2014) recommande de commencer par une question.
-6. La section 7 propose **31 critères vérifiables phrase par phrase**, adaptés à un script en français. Chaque critère renvoie à ses sources.
+6. La section 7 propose **32 critères vérifiables phrase par phrase** (dont D9, la chaîne de boucles des Seo Brothers), adaptés à un script en français. Chaque critère renvoie à ses sources.
 
 ---
 
 ## 1. Le principe « Wait… What? » : origine et définition
+
+### 1.0 La source : le reel des Seo Brothers [Sourcé]
+
+*Section ajoutée après la recherche, à partir de la source fournie par l'utilisateur.* Transcription complète et exemple décomposé : [sources/seo-brothers-wait-what.md](sources/seo-brothers-wait-what.md).
+
+- **Source** : Seo Brothers (@seo.bros), reel Instagram du 10 décembre 2026, https://www.instagram.com/reel/Dgv6I7KR4gw/ (légende : « follow for more retention tips »).
+- **Le principe** : « *Open and close loops. […] you say something that makes people go, "Wait, what?" So they stay to find out. Then you answer it, and that answer makes them go, "Wait, what?" again. And you do that over and over and over.* »
+- **La règle** : « *Every line answered something and gave you something to wonder about.* » Chaque phrase **referme** la question ouverte par la précédente **et en ouvre une nouvelle**.
+- **L'exemple** : « *My brother went missing for two days.* » → « *We found his car at the airport.* » → « *He bought a one way ticket to Vegas.* » → « *He flew there to marry a girl that week.* » Chaque réponse fait naître la question suivante.
+- **Limites** : c'est un format court (reel), et une démonstration plutôt qu'une méthode détaillée. « *Scientifically impossible to scroll past* » et « *they physically can't leave* » sont des formules d'accroche, pas des résultats mesurés.
+
+**Lien avec les autres experts [Synthèse]** : c'est la boucle ouverte (section 3.2) poussée à l'échelle de la phrase. Le principe est **compatible avec la règle de Blackman « une seule question ouverte à la fois »** (section 2.5), car la chaîne referme une boucle avant d'ouvrir la suivante : il n'y a jamais qu'une question en suspens. Le setup → tension → payoff de Blackman applique la même mécanique à l'échelle du segment.
 
 ### 1.1 Ce que j'ai cherché
 
@@ -43,7 +55,7 @@
 - J'ai lu **25 articles de la newsletter de George Blackman** (Substack 2022-2023, puis georgeblackman.com 2024-2026) et ses pages de site. J'ai aussi lu **deux interviews en podcast** (Creator Science n°162 et n°321) et les transcriptions de **12 de ses vidéos YouTube**. Il ne formule nulle part de « principe Wait… What? ».
 - J'ai lu les transcriptions des vidéos de Kallaway, Film Booth, Paddy Galloway, Jenny Hoyos, Veritasium et Johnny Harris citées plus bas, ainsi que le document interne de MrBeast. Aucun n'en fait un principe nommé.
 
-**Conclusion [Sourcé, par absence]** : je n'ai trouvé **aucune source qui attribue ou formule un principe « Wait… What? »**. Je n'en invente pas. Si le terme vient d'une formation payante, d'un post X ou LinkedIn non indexé, ou d'une conversation, il faut demander la source à la personne qui l'a transmis.
+**Conclusion de la recherche initiale [Sourcé, par absence]** : dans ces sources, aucune ne formule de principe « Wait… What? ». La source est le reel des Seo Brothers, fourni ensuite par l'utilisateur (section 1.0).
 
 ### 1.2 Où l'expression apparaît vraiment
 
@@ -58,6 +70,8 @@
 
 ### 1.3 Proposition de définition pour le skill [Synthèse]
 
+> **Le principe (Seo Brothers)** : chaque phrase, ou chaque temps fort, **répond** à la question ouverte juste avant **et ouvre** une nouvelle question. Le spectateur a toujours une raison précise de rester pour la phrase suivante.
+>
 > Une phrase « Wait… What? » provoque chez le spectateur un « Attends… quoi ? » **productif**. Elle **contredit une attente** ou **révèle un manque précis de savoir** (Loewenstein, déclencheurs 1 à 3 ; contraste chez Kallaway). Elle reste **immédiatement compréhensible** (clarté chez Kallaway et Blackman). Elle **promet implicitement une résolution** qui arrive plus tard, mais pas trop tard (payoff chez Blackman, Film Booth et MrBeast).
 >
 > Le « Attends… quoi ? » **improductif** naît de la confusion : formulation ambiguë, plusieurs questions ouvertes à la fois, transition vide, incohérence. Le skill doit le **signaler comme un défaut**.
@@ -465,6 +479,7 @@ Chaque critère précise **ce qu'on vérifie**, des **signaux concrets en franç
 | D6 | **Le concret l'emporte sur l'abstrait** : on peut se représenter ce qui est dit. | Mots creux (« impactant », « optimiser », « booster », « plein de contenu ») sans chiffre ni image. | Blackman (*retention killer ignored…*) |
 | D7 | **Les affirmations fortes sont prouvées plus loin.** | Chaque affirmation choc (« ça va détruire votre chaîne ») doit avoir sa justification. | Film Booth (vers 15:25-15:44) ; Veritasium (legit bait / click trap) ; Blackman (cadrage authentique) |
 | D8 | **La valeur ou les enjeux montent au fil de la vidéo.** | Le point le plus fort n'est ni le tout premier ni enterré à la fin. Les enjeux augmentent. | Kallaway (2e meilleur point d'abord) ; MrBeast (stair stepping) ; Hoyos (constant progression) |
+| D9 | **Chaîne de boucles** : chaque phrase clé répond à la question précédente et en ouvre une nouvelle. | Pour chaque phrase, noter ce qu'elle referme et ce qu'elle ouvre. Signaler les phrases qui ne font ni l'un ni l'autre (temps mort), et les passages où la chaîne se casse : plusieurs phrases d'affilée sans nouvelle question. | Seo Brothers (reel, 2026 : « *Every line answered something and gave you something to wonder about* ») ; Blackman (setup → tension → payoff) ; Film Booth (open loops) |
 
 ### E. Fin de vidéo
 
@@ -485,7 +500,7 @@ Chaque critère précise **ce qu'on vérifie**, des **signaux concrets en franç
 
 ## 8. Limites et points non vérifiés
 
-1. **Origine du « Wait… What? »** : introuvable. Je n'ai rien inventé. À demander à la personne qui a transmis le terme.
+1. **Origine du « Wait… What? »** : introuvable pendant la recherche, puis fournie par l'utilisateur (reel des Seo Brothers, section 1.0). La transcription est automatique (EnviousWispr, modèle Cohere Transcribe 2.0). C'est un format court, et je n'ai pas cherché d'autres contenus des Seo Brothers.
 2. **Accès limités chez George Blackman** :
    - posts X et LinkedIn non lus, car X bloque la lecture automatique ;
    - contenu de la formation *YouTube Scriptwriting Playbook* non accessible ;
@@ -585,6 +600,10 @@ Chaque critère précise **ce qu'on vérifie**, des **signaux concrets en franç
   - *Clickbait is Unreasonably Effective* (17 août 2021) : https://www.youtube.com/watch?v=S2xHZPH5Sng
   - *Khan Academy and the Effectiveness of Science Videos* (17 mars 2011) : https://www.youtube.com/watch?v=eVtCO84MDj8
 - **Johnny Harris**, interview de David Perell (12 mars 2025) : https://www.youtube.com/watch?v=zq4b96m1AvM
+
+### Source du principe « Wait… What? »
+
+- **Seo Brothers** (@seo.bros), reel Instagram (10 décembre 2026) : https://www.instagram.com/reel/Dgv6I7KR4gw/. Transcription : [sources/seo-brothers-wait-what.md](sources/seo-brothers-wait-what.md)
 
 ### Théorie
 
